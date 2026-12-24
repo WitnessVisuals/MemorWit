@@ -1,0 +1,6 @@
+description = "Generate, port, or clean up MEMORY.md for this repository."
+prompt = """
+Call the `activate_skill` tool for `make-memory`, then follow the loaded skill's instructions.
+
+{{args}}
+"""
