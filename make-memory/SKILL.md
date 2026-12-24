@@ -1,7 +1,6 @@
 ---
 name: make-memory
-description: Generate, port, or clean up concise MEMORY.md files and wire a static root AGENTS.md pointer. User load only.
-disable-model-invocation: true
+description: Generate, port, or clean up concise MEMORY.md files and wire a static root AGENTS.md pointer.
 ---
 
 # Make MEMORY.md
